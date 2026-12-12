@@ -137,35 +137,6 @@ A machine learning application that predicts the likelihood of diabetes using pa
 
 **Dataset:** PIMA Indians Diabetes Dataset.
 
----
-
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img
-    height="175"
-    src="https://github-readme-stats.vercel.app/api?username=ahamad-dev&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&cache_seconds=86400"
-    alt="GitHub Statistics"
-  />
-
-  <img
-    height="175"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahamad-dev&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
-    alt="Most Used Languages"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=ahamad-dev&theme=tokyonight&hide_border=true"
-    alt="GitHub Contribution Streak"
-  />
-</p>
-
-
----
-
 
 ## 🐍 My GitHub Contributions
 
