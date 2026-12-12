@@ -1,133 +1,197 @@
 
+<!-- ========================================= -->
+<!--       SHAIK AHAMAD ALISHA - PROFILE       -->
+<!-- ========================================= -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Shaik%20Ahamad%20Alisha&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Java%20Full%20Stack%20Developer%20%7C%20CSE%20Graduate&descAlignY=58&descSize=17" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:00C6FF&height=230&section=header&text=Shaik%20Ahamad%20Alisha&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Java%20Full%20Stack%20Developer%20%7C%20CSE%20Graduate&descAlignY=58&descSize=17" width="100%" />
 </p>
 
 <h3 align="center">
-  Building ideas into practical software solutions 🚀
+  Turning ideas into software, one commit at a time. 🚀
 </h3>
 
 <p align="center">
+  <a href="https://readme-typing-svg.demolab.com">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=00C6FF&center=true&vCenter=true&width=650&lines=Java+Full+Stack+Developer;Building+with+Java+%7C+Spring+Boot+%7C+SQL;Learning+by+building+real-world+projects;Consistency+over+perfection." />
+  </a>
+</p>
+
+<p align="center">
   <a href="https://github.com/ahamad-dev">
-    <img src="https://komarev.com/ghpvc/?username=ahamad-dev&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
+    <img src="https://img.shields.io/badge/GitHub-ahamad--dev-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://www.linkedin.com/in/ahamad-alisha-shaik/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
   </a>
 </p>
 
 ---
 
-<!-- ===================== ABOUT ME ===================== -->
-
 ## 👨‍💻 About Me
 
-Hi! I'm **Shaik Ahamad Alisha**, a Computer Science Engineering graduate from India with an interest in building modern and scalable web applications.
+Hi! I'm **Shaik Ahamad Alisha**, a Computer Science and Engineering graduate passionate about software development and building practical applications.
 
-- 🎓 B.Tech in Computer Science & Engineering.
-- 💻 Interested in **Java Full Stack Development**.
-- 🌱 Currently strengthening my skills in **Java, Spring Boot, REST APIs and SQL**.
-- 🎨 Enjoy building responsive and user-friendly web interfaces.
-- 🔍 Interested in problem-solving, software development and learning new technologies.
-- 🎯 Goal: Become a skilled Full Stack Developer and build real-world applications.
+- 🎓 B.Tech in Computer Science and Engineering.
+- 💻 Interested in Java Full Stack Development.
+- ☕ Working with Java, Object-Oriented Programming and Collections.
+- 🌱 Currently learning Spring Boot, Hibernate, REST APIs and SQL.
+- 🎨 Exploring React and modern frontend development.
+- 🔍 Interested in problem-solving, clean code and software architecture.
+- 🎯 My goal is to become a skilled Full Stack Developer by building real-world applications.
 
 ---
 
-<!-- ===================== TECH STACK ===================== -->
+## ⚡ Current Focus
 
-## 🛠️ Languages, Frameworks & Tools
+```text
+Java              ████████████████ Learning & Practicing
+Spring Boot       ████████████     Learning
+Hibernate / JPA   ████████         Exploring
+MySQL             █████████████    Practicing
+React             ████████         Learning
+REST APIs         ████████████     Building
+Git & GitHub      ████████████████ Practicing
+```
+
+*This represents my learning focus, not a measured proficiency score.*
+
+---
+
+## 🛠️ Technologies & Tools
 
 ### Programming Languages
+
 <p>
-  <img src="https://skillicons.dev/icons?i=java,js,ts" />
+  <img src="https://skillicons.dev/icons?i=java,js" />
 </p>
 
 ### Frontend Development
+
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,react,tailwind,figma" />
+  <img src="https://skillicons.dev/icons?i=html,css,react" />
 </p>
 
 ### Backend Development
+
 <p>
   <img src="https://skillicons.dev/icons?i=spring,nodejs,express" />
 </p>
 
 ### Databases
+
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb" />
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb" />
 </p>
 
-### Tools & Platforms
+### Development Tools
+
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,eclipse,postman" />
+  <img src="https://skillicons.dev/icons?i=git,github,maven,postman,vscode,eclipse" />
 </p>
 
 ---
-
-<!-- ===================== PROJECTS ===================== -->
 
 ## 🚀 Featured Projects
 
-### 💬 ThorChat – Real-Time Chat Application
-A real-time communication application designed to enable users to exchange messages.
+### 🏦 1. Bank Management System
 
-**Technologies:** React.js, Node.js, Express.js, MongoDB, Socket.IO, JWT and bcrypt.
+<kbd>JAVA</kbd> <kbd>SPRING BOOT</kbd> <kbd>MYSQL</kbd> <kbd>REST API</kbd>
 
-### 🩺 Diabetes Prediction System
-A machine learning-based application that predicts the possibility of diabetes using patient health parameters.
+A banking application designed to manage customer accounts and banking operations.
 
-**Machine Learning Algorithms:** Logistic Regression, Decision Tree and Random Forest.
+**Features and development goals:**
+- Account creation and management.
+- Deposit and withdrawal operations.
+- Transaction management.
+- Input validation and exception handling.
+- Database integration.
+- REST API development.
+- React-based frontend integration.
 
-**Technologies:** Python, Machine Learning and PIMA Indians Diabetes Dataset.
+<sub>Currently developing and expanding this project into a Java Full Stack application.</sub>
 
-### 🏦 Bank Management System
-Currently exploring a banking application using Java and Spring Boot.
+### 💬 2. ThorChat – Real-Time Chat Application
 
-**Planned Technologies:** Java, Spring Boot, REST APIs, MySQL and Spring Security.
+<kbd>REACT</kbd> <kbd>NODE.JS</kbd> <kbd>EXPRESS</kbd> <kbd>MONGODB</kbd> <kbd>SOCKET.IO</kbd>
+
+A real-time communication application that enables users to exchange messages.
+
+**Features:**
+- Real-time messaging.
+- User authentication.
+- Secure password hashing.
+- JWT-based authentication.
+- Socket.IO communication.
+
+### 🩺 3. Diabetes Prediction System
+
+<kbd>PYTHON</kbd> <kbd>MACHINE LEARNING</kbd>
+
+A machine learning application that predicts the likelihood of diabetes using patient health parameters.
+
+**Algorithms implemented:**
+- Logistic Regression.
+- Decision Tree.
+- Random Forest.
+
+**Dataset:** PIMA Indians Diabetes Dataset.
 
 ---
-
-<!-- ===================== GITHUB STATISTICS ===================== -->
 
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ahamad-dev&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahamad-dev&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=ahamad-dev&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahamad-dev&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=ahamad-dev&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img width="75%" src="https://streak-stats.demolab.com?user=ahamad-dev&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
 
-<!-- ===================== CONNECT ===================== -->
-
-## 🤝 Connect With Me
+## 📈 Contribution Activity
 
 <p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ahamad-dev&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+</p>
+
+---
+
+## 🔥 Recent Public Commits
+
+<!--START_SECTION:recent-commits-->
+
+_Recent public commits will appear here after the GitHub Actions workflow runs._
+
+<!--END_SECTION:recent-commits-->
+
+---
+
+## 🤝 Let's Connect
+
+<p align="center">
+  <a href="https://github.com/ahamad-dev">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" />
+  </a>
   <a href="https://www.linkedin.com/in/ahamad-alisha-shaik/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
   </a>
   <a href="mailto:ahamadwebdev@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  <a href="https://github.com/ahamad-dev">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/Gmail-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
 
----
-
 <p align="center">
-  <b>💡 Learn continuously. Build consistently. Improve every day.</b>
+  <b>💡 Learn continuously. Build consistently. Keep improving.</b>
 </p>
 
 <p align="center">
-  <i>Thanks for visiting my profile! Have a great day. 😊</i>
+  <i>Thanks for visiting my GitHub profile! 😊</i>
 </p>
 
-<!-- ===================== FOOTER ===================== -->
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:00C6FF&height=110&section=footer" width="100%" />
 </p>
