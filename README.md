@@ -164,7 +164,14 @@ A machine learning application that predicts the likelihood of diabetes using pa
 
 <!--START_SECTION:recent-commits-->
 
-_Recent public commits will appear here after the GitHub Actions workflow runs._
+- **12 Dec 2026** · [ahamad-dev/Bank-Management-System](https://github.com/ahamad-dev/Bank-Management-System) · [`e6a385d`](https://github.com/ahamad-dev/Bank-Management-System/commit/e6a385db3516df8ed4b48280880e4ca751da3be7) — added dbconnection and dao and service layaer for deposit and withdrawal operations
+- **10 Dec 2026** · [ahamad-dev/KodNest-Java](https://github.com/ahamad-dev/KodNest-Java) · [`c77aaf0`](https://github.com/ahamad-dev/KodNest-Java/commit/c77aaf0567a4de4d280e2e743af4301a80b09d25) — 10-12-26
+- **10 Dec 2026** · [ahamad-dev/Bank-Management-System](https://github.com/ahamad-dev/Bank-Management-System) · [`8aa42d3`](https://github.com/ahamad-dev/Bank-Management-System/commit/8aa42d3b3b84a3f354cc6c4f7183693aaa982151) — Add input validation and exception handling
+- **04 Dec 2026** · [ahamad-dev/KodNest-Java](https://github.com/ahamad-dev/KodNest-Java) · [`d3a148e`](https://github.com/ahamad-dev/KodNest-Java/commit/d3a148e2bdfa4208798f5d24a6e55ca79d46c1a0) — push
+- **04 Dec 2026** · [ahamad-dev/Bank-Management-System](https://github.com/ahamad-dev/Bank-Management-System) · [`139df9c`](https://github.com/ahamad-dev/Bank-Management-System/commit/139df9c2aad79d4fdd46a25e1350f8711533bfc0) — Transaction history feature added
+- **03 Dec 2026** · [ahamad-dev/KodNest-Java](https://github.com/ahamad-dev/KodNest-Java) · [`8c40bc0`](https://github.com/ahamad-dev/KodNest-Java/commit/8c40bc090ef590aecbeebe96d9c970a9c958509c) — new code push
+- **01 Dec 2026** · [ahamad-dev/KodNest-Java](https://github.com/ahamad-dev/KodNest-Java) · [`a39564f`](https://github.com/ahamad-dev/KodNest-Java/commit/a39564fa323e381d64933f4b9c7502102b5d1e0a) — push
+- **29 Nov 2026** · [ahamad-dev/Bank-Management-System](https://github.com/ahamad-dev/Bank-Management-System) · [`0bc0cd3`](https://github.com/ahamad-dev/Bank-Management-System/commit/0bc0cd38f96bcbbf5cb338f4b8238308e125bdd9) — Update gitignore to exclude class files
 
 <!--END_SECTION:recent-commits-->
 
