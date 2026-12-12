@@ -152,11 +152,27 @@ A machine learning application that predicts the likelihood of diabetes using pa
 
 ---
 
-## 📈 Contribution Activity
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ahamad-dev&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-</p>
+## 🐍 My GitHub Contributions
+
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/ahamad-dev/ahamad-dev/output/github-snake-dark.svg"
+  />
+
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/ahamad-dev/ahamad-dev/output/github-snake.svg"
+  />
+
+  <img
+    alt="GitHub Contribution Snake Animation"
+    src="https://raw.githubusercontent.com/ahamad-dev/ahamad-dev/output/github-snake.svg"
+    width="100%"
+  />
+</picture>
+
 
 ---
 
