@@ -139,16 +139,30 @@ A machine learning application that predicts the likelihood of diabetes using pa
 
 ---
 
+
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=ahamad-dev&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahamad-dev&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+  <img
+    height="175"
+    src="https://github-readme-stats.vercel.app/api?username=ahamad-dev&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&cache_seconds=86400"
+    alt="GitHub Statistics"
+  />
+
+  <img
+    height="175"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahamad-dev&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
+    alt="Most Used Languages"
+  />
 </p>
 
 <p align="center">
-  <img width="75%" src="https://streak-stats.demolab.com?user=ahamad-dev&theme=tokyonight&hide_border=true" />
+  <img
+    src="https://streak-stats.demolab.com?user=ahamad-dev&theme=tokyonight&hide_border=true"
+    alt="GitHub Contribution Streak"
+  />
 </p>
+
 
 ---
 
