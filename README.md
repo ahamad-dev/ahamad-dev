@@ -165,6 +165,7 @@ A machine learning application that predicts the likelihood of diabetes using pa
 
 <!--START_SECTION:recent-commits-->
 
+- **18 Dec 2026** · [ahamad-dev/placement-eligibility-decision-engine](https://github.com/ahamad-dev/placement-eligibility-decision-engine) · [`c878c00`](https://github.com/ahamad-dev/placement-eligibility-decision-engine/commit/c878c00e3eb159893dfe0480c4dcc3873bb16b07) — final push
 - **13 Dec 2026** · [ahamad-dev/Bank-Management-System](https://github.com/ahamad-dev/Bank-Management-System) · [`dd8a8ae`](https://github.com/ahamad-dev/Bank-Management-System/commit/dd8a8aea2106f6a09ac9bd08e324e621cb3d4bde) — add database exception handling
 - **12 Dec 2026** · [ahamad-dev/Bank-Management-System](https://github.com/ahamad-dev/Bank-Management-System) · [`e6a385d`](https://github.com/ahamad-dev/Bank-Management-System/commit/e6a385db3516df8ed4b48280880e4ca751da3be7) — added dbconnection and dao and service layaer for deposit and withdrawal operations
 - **10 Dec 2026** · [ahamad-dev/KodNest-Java](https://github.com/ahamad-dev/KodNest-Java) · [`c77aaf0`](https://github.com/ahamad-dev/KodNest-Java/commit/c77aaf0567a4de4d280e2e743af4301a80b09d25) — 10-12-26
@@ -172,7 +173,6 @@ A machine learning application that predicts the likelihood of diabetes using pa
 - **04 Dec 2026** · [ahamad-dev/KodNest-Java](https://github.com/ahamad-dev/KodNest-Java) · [`d3a148e`](https://github.com/ahamad-dev/KodNest-Java/commit/d3a148e2bdfa4208798f5d24a6e55ca79d46c1a0) — push
 - **04 Dec 2026** · [ahamad-dev/Bank-Management-System](https://github.com/ahamad-dev/Bank-Management-System) · [`139df9c`](https://github.com/ahamad-dev/Bank-Management-System/commit/139df9c2aad79d4fdd46a25e1350f8711533bfc0) — Transaction history feature added
 - **03 Dec 2026** · [ahamad-dev/KodNest-Java](https://github.com/ahamad-dev/KodNest-Java) · [`8c40bc0`](https://github.com/ahamad-dev/KodNest-Java/commit/8c40bc090ef590aecbeebe96d9c970a9c958509c) — new code push
-- **01 Dec 2026** · [ahamad-dev/KodNest-Java](https://github.com/ahamad-dev/KodNest-Java) · [`a39564f`](https://github.com/ahamad-dev/KodNest-Java/commit/a39564fa323e381d64933f4b9c7502102b5d1e0a) — push
 
 <!--END_SECTION:recent-commits-->
 
